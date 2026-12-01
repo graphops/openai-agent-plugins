@@ -2,7 +2,7 @@
 name: graphops-subgraphs
 description: Query indexed blockchain entities with GraphQL through GraphOps Subgraphs, by Deployment CID, Graph Network Subgraph ID or Endpoint Alias, authenticated with a GraphOps API key. Use when code or a question needs Subgraph data from subgraphs.graphops.xyz, pagination over entities, indexing freshness from _meta, or a choice of which Subgraph identifier an application should query.
 metadata:
-  version: 02631f8cc54579d5
+  version: f8ff11983d4e42ad
   source: https://docs.graphops.xyz/.well-known/agent-skills/graphops-subgraphs/SKILL.md
 ---
 
@@ -88,7 +88,7 @@ GraphOps platform, and you can explain the steps from
 | `401`                                                   | The key is missing or invalid. Stop and ask the person to check `GRAPHOPS_API_KEY`.                                                                                                                                                                    |
 | `403` with `credits_exhausted` or `usage_access_paused` | Stop and tell the person. Don't retry.                                                                                                                                                                                                                 |
 | `404`                                                   | The identifier doesn't resolve, or the Endpoint Alias belongs to another organization. Check the identifier.                                                                                                                                           |
-| Subgraph unavailable                                    | No indexer is serving that deployment. Read the matching section of [Troubleshooting](https://docs.graphops.xyz/subgraphs/troubleshooting.md).                                                                                                         |
+| Subgraph unavailable                                    | No Indexer is serving that deployment. Read the matching section of [Troubleshooting](https://docs.graphops.xyz/subgraphs/troubleshooting.md).                                                                                                         |
 | GraphQL validation errors                               | The query doesn't match the schema. Re-read the schema; don't guess field names.                                                                                                                                                                       |
 | `429`                                                   | `request_rate_limited`: wait for `Retry-After`, then retry with backoff and jitter. The limit counts the whole organization, so reduce query rate if it repeats. See [Query rate](https://docs.graphops.xyz/subgraphs/usage-and-limits.md#query-rate). |
 
